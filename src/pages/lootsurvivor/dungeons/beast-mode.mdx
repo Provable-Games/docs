@@ -1,0 +1,120 @@
+# Beast Mode
+
+Beast Mode is the main Loot Survivor dungeon. You enter with one Dungeon Ticket or a Golden Token, then go hunting. When a run ends, you verify it onchain and claim every named Beast it killed that nobody else has collected yet. Each one becomes a Beast collectible in your wallet, and the first collection of a Beast also pays a SURVIVOR reward. The dungeon has been open since 3 November 2026 at 12:05 UTC. Everything on this page is as of 30 November 2026.
+
+## At a Glance
+
+| | |
+| --- | --- |
+| **Entry** | 1 Dungeon Ticket, or a Golden Token (one free run every 7 days) |
+| **Opened** | 3 November 2026, 12:05 UTC |
+| **Run length** | Endless. The run ends when your adventurer dies |
+| **Rewards** | Beast collectibles and SURVIVOR, plus the Pain Whisper bounty |
+| **Claiming** | On the death screen, after you verify the run |
+| **Game page** | `/beastmode` in the game client |
+
+## How to Enter
+
+Press **Enter Dungeon** on the Beast Mode page and choose how to pay:
+
+- **Ticket:** uses one [Dungeon Ticket](/lootsurvivor/dungeon-tickets) from your wallet. The ticket is burned when the run is created.
+- **Golden Pass:** shows up only if you hold a [Golden Token](/lootsurvivor/golden-token). Each Golden Token gives one free run every 7 days. A run entered with a Golden Token expires 10 days after it was created, so play it.
+- **Balance:** pay with a token you already hold. The client swaps it for a ticket and enters you in the same flow.
+
+Runs bought with a ticket never expire. You can buy a run now and play it later.
+
+## How a Run Works
+
+Beast Mode runs on the commit-reveal system that all current dungeons use:
+
+1. **Start:** you begin with 100 health, 40 gold and 12 randomly assigned stat points.
+2. **Play:** each move is committed onchain as you make it. The randomness behind a move comes from a later block hash, so nobody can know the result before the move is locked in. Moves are Starknet transactions, so your account pays a small amount of STRK gas for each one.
+3. **Hunt:** only Beasts of level 19 or higher carry a special name (a prefix and a suffix), and only named Beasts can be collected. They show up as your adventurer gets stronger.
+4. **Die:** the run ends when your adventurer dies. Beast Mode has no Exit Dungeon button.
+5. **Verify:** at the end, the run is replayed and checked onchain. Verification records every named Beast you killed. Nothing can be claimed until it is done.
+
+## Collecting Beasts
+
+The game shows when a Beast in front of you can still be collected. Named Beasts that are already minted aren't offered, so you don't pay gas for nothing.
+
+When the run ends, the death screen lists the Beasts you can claim:
+
+1. Wait out the short countdown (**READY IN N BLOCKS**). The run can't be verified until the block hash behind your last move exists.
+2. Press **Verify Game**. This is one transaction.
+3. Press **Claim Beasts**. This is a second transaction. It mints each Beast to the wallet that owns the adventurer.
+
+Some things to know:
+
+- **First claim wins.** Every species, prefix and suffix exists only once. If two players kill the same named Beast, the first one to claim it gets it. If you try to leave with Beasts unclaimed, the game warns you: "Another player could mint it first."
+- **Claims are permissionless.** Anyone can send the claim for a verified kill, but the Beast always goes to the adventurer's owner, never to whoever sent it.
+- **Rarity and card grade are fixed by the kill.** See [Beast Collectibles](/lootsurvivor/beasts/collectibles) for the rarity odds and card grades.
+- **Beasts are transferable** from the moment they're minted.
+- **Replacement species.** When one of the 75 species runs out of names, its Beasts can be switched to a replacement species. That switch only affects kills made after it, and a Beast minted as a replacement species pays no SURVIVOR.
+
+## Rewards
+
+### Beast Collectibles
+
+There are 75 species and 93,225 collectible Beasts in total: 1,243 per species (69 prefixes × 18 suffixes, plus a Genesis). The Beast Mode page shows how many are left.
+
+### SURVIVOR
+
+The first collection of a named Beast pays [SURVIVOR](/lootsurvivor/token), sent with the same claim:
+
+| Tier | SURVIVOR |
+| --- | --- |
+| T1 | 14 |
+| T2 | 12 |
+| T3 | 10 |
+| T4 | 8 |
+| T5 | 6 |
+
+A Beast that is minted again later, or minted as a replacement species, pays nothing.
+
+### Wanted Beast Bounty
+
+"Pain Whisper" Warlock carries a bounty of **33,333 STRK**. The owner of the Pain Whisper Beast claims it once, onchain. If your run kills it, the death screen shows **Claim Jackpot** after you've claimed the Beast. The other two wanted Beasts, "Torment Bane" and "Demon Grasp" Dragon, have already been slain. Details: [Wanted Beasts](/lootsurvivor/beasts/wanted-beasts).
+
+## Where Ticket Money Goes
+
+Tickets are sold for LORDS. Sale proceeds are split:
+
+- **80%** buys SURVIVOR for the Survivor DAO treasury.
+- **20%** goes to veLORDS holders.
+
+The ticket you spend on entry is burned. Pricing and issuance are on [Dungeon Tickets](/lootsurvivor/dungeon-tickets).
+
+## FAQ
+
+### Did my Beast go to my wallet automatically?
+
+No. Beasts are minted only when you claim them on the death screen, after **Verify Game**. If you left before claiming, another player who killed the same Beast can claim it first.
+
+### Why isn't the Beast I killed shown on the death screen?
+
+It was probably minted already, by someone else's earlier kill or claim. Only Beasts that are still free are offered. If you just died, give the game a moment to sync your kills and check again.
+
+### How often can I use my Golden Token?
+
+Once every 7 days per Golden Token. The run it creates expires 10 days later.
+
+### Do I have to play my ticket run straight away?
+
+No. A run bought with a ticket never expires.
+
+### Can I exit early and keep what I found?
+
+There is no early exit in Beast Mode. Your Beasts are claimed when the run ends, whether that run lasted five minutes or five hours.
+
+### Why do I need STRK?
+
+Every move, the verification and the claim are Starknet transactions. Your account pays the gas.
+
+## Related
+
+- [Dungeon Tickets](/lootsurvivor/dungeon-tickets)
+- [Golden Token](/lootsurvivor/golden-token)
+- [Beast Collectibles](/lootsurvivor/beasts/collectibles)
+- [Wanted Beasts](/lootsurvivor/beasts/wanted-beasts)
+- [SURVIVOR Token](/lootsurvivor/token)
+- [Game Modes](/lootsurvivor/game-modes)

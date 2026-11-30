@@ -1,0 +1,87 @@
+# Tournaments
+
+The Tournaments dungeon is where you enter Loot Survivor competitions without leaving the game. Each tournament is run on [Budokan](/budokan), Provable Games' on-chain tournament platform: you enter, play your runs in the game window, your best settled score goes on the leaderboard, and the top places share the prize pool. The same page also hosts **brackets** (single-elimination knockouts) and links to the daily [PvP Dungeons](/lootsurvivor/dungeons/pvp) tables.
+
+*As of 30 November 2026. The Tournaments dungeon is live. Which tournaments and brackets are open changes all the time, so check the Overview tab for what's running now.*
+
+## Finding a tournament
+
+Open **Tournaments** from the dungeon list. The Overview tab groups everything by stage:
+
+| Section | Meaning |
+| --- | --- |
+| **Open for Entry** | You can enter or register now. |
+| **Upcoming** | Announced; entry or play hasn't started. |
+| **In Progress** | Games are being played. |
+| **In Submission** | Play is over and scores are being locked onto the leaderboard. |
+| **Recently Concluded** | Finished. Prizes can be claimed. |
+
+Open a tournament to see its schedule, entry requirements, prize table and leaderboard. **My Games** lists the games you've entered, grouped by tournament. If you have a match coming up in a bracket, it shows as its own card at the top of the Overview.
+
+## Entering
+
+Every tournament sets its own entry rules. The detail page tells you what applies and whether your account qualifies.
+
+- **Entry fee.** Pay the fee in the tournament's token when you enter. The entry mints your game and opens it.
+- **Free entry.** Some tournaments are sponsored and cost nothing to enter.
+- **Token-gated.** You have to hold a qualifying token.
+- **Allowlist.** Only listed addresses can enter. Some allow more than one entry per address, and the page shows how many you've used.
+- **Discord role.** Some tournaments need a role in the Loot Survivor Discord, such as **Super Survivor**. Log in, connect Discord, then claim your entries from the tournament page. See [Community and Discord](/lootsurvivor/community) for linking your wallet.
+
+## Prizes
+
+The prize panel shows how the pool is split by place, and where it comes from: sponsored, entry fees, or both. A pool funded by entry fees grows as more players enter. Only the places shown in the prize table are paid.
+
+## Playing and scoring
+
+1. **Play during the game window.** Your tournament games use the tournament's own [settings](/lootsurvivor/settings), so every entrant starts the same way.
+2. **Settle your run.** Tournament games run on the commit-reveal system: a run's score only counts once it's settled (verified) on-chain. The app settles your finished runs for you and shows the progress in a notification. Settling is a transaction, so you need some gas. If you run short, the app asks you to add STRK and retry.
+3. **Your score is submitted.** When the submission window opens, your settled score goes onto the leaderboard automatically. If it doesn't, the game shows a button to lock it in yourself. A locked score is final.
+
+## Claiming prizes
+
+When a tournament is finalized, a winning player sees a **claimable rewards** banner on the Tournaments page. Claim it there, and the prize is paid to your wallet. The rewards button in the app's header also lists prizes waiting for you.
+
+## Brackets
+
+A bracket is a single-elimination knockout built on Budokan tournaments. Players register, a random draw seats them, and each match is its own small tournament. The better score in each match advances until one champion is left. How brackets work underneath is covered in [Budokan brackets](/budokan/brackets). In Loot Survivor:
+
+- **Registering.** Register (and pay the fee, if there is one) from the bracket's page before the deadline. Some brackets need every seat filled by the deadline. Others start with as few as 2 players. Invite-only brackets have their players set by the creator, so there's nothing to register.
+- **Your matches.** The **Bracket** tab shows the tree, your next match and your opponent. Each match gives every player a set number of runs, and your best one counts. Your next game is normally entered for you. If that's delayed, you can enter it yourself from the match.
+- **Alerts.** Choose **Notify me when rounds start** on a bracket, then **Alert me when my match starts**. This asks you to sign once to prove the wallet is yours.
+- **Prizes.** Prizes become claimable once the final is finalized. Claim from the bracket page.
+- **Refunds.** If a bracket can't start (not enough players registered, or match setup didn't finish in time), anyone can cancel it, and entry fees go back to the wallets that paid them in full. Gas isn't refunded. Players left out of a smaller draw can recover their fee from the bracket page.
+
+## Head-to-head (1v1)
+
+Head-to-head 1v1s were tested as two-player brackets. They are **not running** right now. If an old 1v1 still shows in your history, it's a past match.
+
+## Eligibility and regions
+
+Tournaments are real play on mainnet, so the [Terms of Service](https://www.lootsurvivor.io/terms) apply. The app can't be used from sanctioned regions. Some regions can't enter dungeons that pay real-token prizes. The app tells you when you try to enter if this applies to you.
+
+## FAQ
+
+**Are there tournaments running right now?**
+
+Check the Tournaments Overview: open, upcoming and live events are listed there. New events are announced on [@LootSurvivor](https://x.com/LootSurvivor) and in Discord.
+
+**I played a great run but it's not on the leaderboard.**
+
+A run only counts once it's settled on-chain, and scores go onto the leaderboard during the submission window. Check the settlement notification or My Games. If settling failed because you ran out of gas, add some STRK and retry.
+
+**Why can't I enter this tournament?**
+
+Open it and read the entry requirement. It might need an entry fee, a token, an allowlist spot or a Discord role. Make sure you're logged in with the account that qualifies. For role-gated events, link the wallet you play with to Discord first.
+
+**How do I get my prize?**
+
+When the tournament is finalized you'll see a claimable rewards banner on the Tournaments page. Claim it and the prize goes to your wallet.
+
+**A bracket I registered for never started. Do I get my fee back?**
+
+Yes. A bracket that can't start can be cancelled, and entry fees are refunded to the wallets that paid. Gas isn't refunded.
+
+**Are there 1v1 matches?**
+
+Not at the moment.

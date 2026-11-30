@@ -1,0 +1,119 @@
+# Greed Run
+
+Greed Run is the Loot Survivor dungeon where you choose your own stake. You enter with a wager in STRK, and every level you reach raises your payout, up to 250x your wager at level 40. Exit the dungeon while you're alive and you claim the payout for your level. Die in battle and your wager stays in the prize pool. Wins are paid from a shared pool of staked STRK called the house. Figures on this page are as of 30 November 2026 unless a different date is given. Live numbers are always on the Greed Run page in the game.
+
+## At a Glance
+
+| | |
+| --- | --- |
+| **Entry** | Your wager: at least 10 STRK, at most 1/1000 of the house's liquidity |
+| **Fee** | 5% of each wager goes to the Survivor DAO treasury |
+| **Payout** | Wager after fee × level multiplier × pool ratio |
+| **Top multiplier** | 250x at level 40 (before the pool ratio) |
+| **Paid in** | Hyper xSTRK, sent to your wallet |
+| **Claim window** | 24 hours from entering |
+| **Starting adventurer** | A Wand and 12 random stat points, no starting luck |
+
+## How to Enter
+
+1. Open Greed Run and press **Enter Dungeon**.
+2. Choose your wager. The minimum is 10 STRK. The maximum is 1/1000 of the house's liquidity, which was about 88 STRK on 30 November 2026. The page shows the current range in dollars.
+3. Pay with any token. The client swaps it to STRK on the way in. If you hold Hyper xSTRK from an earlier win, you can choose **Pay with Balance** and wager it directly.
+
+When you enter, 5% of the wager goes to the Survivor DAO treasury. The other 95% is the wager your payout is based on, and it goes into the prize pool.
+
+Greed Run pays real-token rewards, so it isn't offered in some locations. Where it's blocked, the game refuses new entries, but you can still cash out a balance you already hold.
+
+## How a Run Works
+
+Greed Run uses the same commit-reveal system as the other current dungeons. Each move is committed onchain and resolved by a later block hash, so neither you nor anyone else can know a move's result before it's locked in. Moves are Starknet transactions, so your account pays a small amount of STRK gas for each one.
+
+The run has no level cap for play, but the payout stops rising at level 40.
+
+### Exit or die
+
+- **Exit Dungeon:** once your adventurer has some XP and isn't in a fight, the game shows your current payout, the payout at the next level and an **Exit Dungeon** button. Exiting ends the run with your payout locked in for the level you've reached.
+- **Death:** if your adventurer dies, the run pays nothing and your wager stays in the pool.
+
+You can't exit in the middle of a fight. Flee or win first.
+
+### Claiming
+
+After you exit, the game counts down a few blocks until your last move can be checked. Then one button verifies the run and claims your payout in a single transaction. A very long run can't fit both in one transaction. In that case, verify first, then claim.
+
+**You must claim within 24 hours of entering.** After that, the payout can't be claimed. The game says "This run's 24 hour claim window has closed."
+
+## The Payout
+
+**Payout = wager after fee × level multiplier × pool ratio**
+
+The multiplier grows by 1.2x per level:
+
+| Level | Multiplier |
+| --- | --- |
+| 1 | 0.20x |
+| 5 | 0.42x |
+| 10 | 1.05x |
+| 15 | 2.62x |
+| 20 | 6.52x |
+| 25 | 16.23x |
+| 30 | 40.38x |
+| 35 | 100.47x |
+| 40 and above | 250x |
+
+The **pool ratio** is the prize pool's value divided by the liquidity the house put in. When players have been winning and the pool is below that baseline, every payout shrinks. When the pool is above it, every payout grows. On 30 November 2026 the ratio was about 0.81, so the top payout was about 202x and the **break-even level** was 11. Break-even is the first level where the payout is at least your wager after fee. The Greed Run page always shows the current break-even level and the live top multiplier.
+
+Both values come from the pool at the moment you claim. The payout you see while playing is a live estimate.
+
+## Hyper xSTRK and Cashing Out
+
+Payouts arrive in your wallet as **Hyper xSTRK**, the token of the Troves Hyper xSTRK vault. It's STRK staked through Endur, so its value in STRK rises over time. It's in your own wallet, and the game doesn't hold it. The game calls it your **Game Balance**.
+
+With Hyper xSTRK you can:
+
+- **Play again:** wager it directly with **Pay with Balance**.
+- **Cash out:** open your Game Balance and press **unstake and cash out**. This always cashes out the whole balance. The vault takes a few hours to unwind it. When it's ready, collect it in the same window and you receive USDC.
+
+## The House
+
+The prize pool is funded by liquidity providers, called the house. Deposits are in STRK and are staked through Endur xSTRK and the Troves Hyper xSTRK vault. Lost wagers stay in the pool, and while the pool is above its baseline, new wagers add to what the house is owed. The house takes the risk: a big win can pull the pool below its baseline.
+
+House deposits are currently limited to an allowlist. On 17 November 2026 the Survivor DAO treasury was the only liquidity provider. Even where Greed Run is blocked, house withdrawals still work.
+
+## Where the Money Goes
+
+- **5% of every wager** goes to the Survivor DAO treasury. This has applied since 10 November 2026.
+- **The other 95%** goes into the prize pool. Winners are paid from it and lost wagers stay in it.
+
+## FAQ
+
+### I died at level 25. Do I get anything?
+
+No. Only exiting through **Exit Dungeon** pays out. A death in battle leaves your wager in the pool.
+
+### Why is my payout less than the multiplier times my wager?
+
+Two reasons. The multiplier applies to your wager after the 5% fee, and it's scaled by the pool ratio. When the pool is below its baseline, payouts shrink.
+
+### I exited but never claimed. Can I still get it?
+
+Only within 24 hours of entering the run. After that, the claim is refused.
+
+### What's the most I can wager?
+
+1/1000 of the house's liquidity, about 88 STRK on 30 November 2026. The minimum is 10 STRK. The entry window always shows the current range.
+
+### How do I turn Hyper xSTRK into USDC?
+
+Open your Game Balance and press **unstake and cash out**. After a few hours the cash-out is ready, and you collect it as USDC from the same window.
+
+### Can I be the house?
+
+House deposits are limited to an allowlist right now, so most players can't deposit.
+
+## Related
+
+- [Game Modes](/lootsurvivor/game-modes)
+- [Beast Mode](/lootsurvivor/dungeons/beast-mode)
+- [Loot Bag](/lootsurvivor/dungeons/loot-bag)
+- [Combat](/lootsurvivor/combat)
