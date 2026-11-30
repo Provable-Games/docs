@@ -7,13 +7,29 @@ import { ContractTable } from "../../../components/ContractTable";
 
 # Musical Onchain Beasts
 
-Beast collectibles are **Musical Onchain Beasts** (symbol **MOB**) on Starknet: fully onchain cards with animated art, card grades and [music](/lootsurvivor/beasts/music). There are more than 86,000 Beasts across 75 species, and those species can hold at most 93,225 live Beasts, 1,243 per species including its Genesis.
+Beast collectibles are **Musical Onchain Beasts** (symbol **MOB**) on Starknet: fully onchain cards with animated art, card grades and [music](/lootsurvivor/beasts/music). The collection is **expandable**: it started with the 75 Originals, and new species are registered into the same collection for new dungeons and communities. Every species can hold at most 1,243 live Beasts (69 prefixes × 18 suffixes, plus its Genesis). There are more than 86,000 Beasts in total, most of them Originals.
+
+## Species
+
+As of 30 November 2026 the collection has **122 species**:
+
+| Species IDs | Set | How you get them |
+| --- | --- | --- |
+| 1–75 | **Originals**: the classic Loot Survivor beasts (Warlock to Skeleton) | Collect them in [Beast Mode](/lootsurvivor/dungeons/beast-mode). Most existing Originals came from the airdrop of earlier Beasts. |
+| 76 | **Tiddy Mun** (Magic, T1) | Airdropped to holders of the earlier Tiddy Mun collection. 12 exist, including the Genesis. |
+| 77 | **Black Shuck** (Hunter, T1) | Airdropped to holders of the earlier Black Shuck collection. 28 exist, including the Genesis. |
+| 78–107 | **Loot Dungeon**: 30 creatures, from Koschei to Domovoi, with Regular and **Mega** forms | Collect them in the [Loot Bag](/lootsurvivor/dungeons/loot-bag) dungeon |
+| 108–122 | **Abstract**: 15 beasts, from Hand of Bekda to Shroom | Collect them in the [Abstract Dungeon](/lootsurvivor/dungeons/free-and-community#abstract-dungeon) |
+
+New species can be added later without a new contract, so check the collection page in the game for the current list. Each species has its own art, music and minter, and only that species' dungeon can mint it. The **Set** filter on the collectables page shows one set at a time.
+
+Loot Dungeon and Abstract species use their own art and music. Their combat type and tier match the Originals they stand in for during a run, as explained on [Beasts](/lootsurvivor/beasts#beasts-by-dungeon).
 
 <BeastRarityCards />
 
 ## Earning a Beast
 
-Be the first to defeat a named Beast in [Beast Mode](/lootsurvivor/guide/getting-started).
+Be the first to defeat a named Beast in a dungeon that collects that species: [Beast Mode](/lootsurvivor/dungeons/beast-mode) for the Originals, [Loot Bag](/lootsurvivor/dungeons/loot-bag) for Loot Dungeon species and the [Abstract Dungeon](/lootsurvivor/dungeons/free-and-community#abstract-dungeon) for Abstract species.
 
 - **Preview:** when a collectable Beast appears, the game client shows the grade it would have.
 - **Claim:** when the run ends, choose **Verify Game** and then **Claim Beasts** on the death screen. These are two onchain transactions, and claims are only paid for verified runs. The NFT goes to the adventurer's owner, and the first claim of a beast wins.

@@ -119,11 +119,11 @@ There is no hard level cap. The theoretical maximum depends on your ability to s
 
 **How are beasts generated?**
 
-Beasts are generated from VRF seeds based on your adventurer's level, a random seed value, and tier distribution tables. See: [Combat Mechanics](/lootsurvivor/combat).
+Beasts are generated from your adventurer's level, the action's randomness (the hash of a Starknet block produced after you committed) and tier distribution tables. See: [Combat Mechanics](/lootsurvivor/combat).
 
 **Can I predict market items?**
 
-No. Market items use VRF seeds for true randomness (unless configured otherwise in settings).
+No. Market items come from the same commit-reveal randomness, unless the dungeon's [settings entry](/lootsurvivor/settings#randomness) uses a seeded mode.
 
 ## Troubleshooting
 

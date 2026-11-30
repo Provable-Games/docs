@@ -6,13 +6,30 @@ layout: docs
 
 Beasts are the creatures you'll encounter and battle throughout your adventures in Loot Survivor. Understanding beast types, tiers, and combat advantages is crucial for survival and progression.
 
+There are two ideas worth keeping apart:
+
+- **The beasts you fight.** Every dungeon runs on the same game, with the same 75 beasts underneath: 3 combat types × 5 tiers × 5 beasts. Some dungeons dress them up as their own creatures, but a beast's type and tier, and so how it fights, never change.
+- **The beasts you collect.** [Musical Onchain Beasts](/lootsurvivor/beasts/collectibles) is one collection that keeps growing. It started with the 75 Originals, and new **species** are added for new dungeons and communities. Each dungeon decides which species you can collect there.
+
+*As of 30 November 2026.*
+
+## Beasts by dungeon
+
+| Dungeon | Beasts you see in a run | Beasts you can collect |
+| --- | --- | --- |
+| [Beast Mode](/lootsurvivor/dungeons/beast-mode), Greed Run, tournaments and most other dungeons | The 75 Originals, listed below | The 75 Originals (Beast Mode only) |
+| [Loot Bag](/lootsurvivor/dungeons/loot-bag) | 30 Loot creatures, two for each type and tier, each standing in for the matching Originals | The 30 Loot Dungeon species, in Regular and Mega forms |
+| [Abstract Dungeon](/lootsurvivor/dungeons/free-and-community#abstract-dungeon) | 15 Abstract beasts, one for each type and tier | The 15 Abstract species |
+
+In the Loot Bag and Abstract dungeons the beast on screen is the one you'd collect, but its combat type, tier and strength come from the Original it stands in for. Everything on this page about types, tiers and combat applies to every dungeon.
+
 ## Beast Overview
 
 <div style={{ background: '#1a1a1a', padding: '1.5rem', borderRadius: '8px', margin: '2rem 0', lineHeight: '1.8' }}>
 
 <div style={{ marginBottom: '1rem' }}>
 
-**75 unique beasts** populate Loot Survivor, each with distinct characteristics:
+**75 Original beasts** sit underneath every dungeon, each with distinct characteristics:
 
 </div>
 
@@ -21,7 +38,7 @@ Beasts are the creatures you'll encounter and battle throughout your adventures 
 - **3 Combat Types**: Magical, Hunter, and Brute
 - **5 Tiers**: T1 (Legendary) to T5 (Common)
 - **Special Names**: High-level beasts gain name prefixes at level 19+
-- **Dynamic Generation**: Each encounter uses VRF seeds for true randomness
+- **Fair Generation**: Each encounter's randomness comes from a Starknet block produced after you commit your action (see [Game Settings](/lootsurvivor/settings#randomness))
 
 </div>
 
@@ -45,7 +62,7 @@ Beasts are the creatures you'll encounter and battle throughout your adventures 
 
 </div>
 
-## Beast Categories
+## The 75 Originals
 
 ### 🪄 Magical Beasts (25 Total)
 
@@ -127,7 +144,7 @@ High-level beasts (Level 19+) can gain **special name prefixes** that provide:
 
 ### Generation System
 
-- **VRF Seeds**: True randomness for beast selection (configurable in settings)
+- **Commit-reveal randomness**: Beast selection uses a future block's hash, and each dungeon's [settings entry](/lootsurvivor/settings#randomness) sets the randomness mode
 - **Level Scaling**: Beast level is randomly derived when you encounter it, based on your adventurer's current level. Higher adventurer levels can produce higher level beasts
 - **Beast Power**: Calculated as `Beast Level × (6 - Beast Tier)` — a high-level T1 beast is the strongest possible encounter
 - **Tier Distribution**: Higher tiers become more common at lower levels
@@ -153,6 +170,6 @@ XP Reward = Minimum 4 + beast tier bonuses
 - [Combat Mechanics](/lootsurvivor/combat) - Detailed damage calculations
 - [Battle Guide](/lootsurvivor/guide/battle) - Combat tactics and interface
 - [Loot System](/lootsurvivor/loot) - Equipment and weapons
-- [Beast Collectibles](/lootsurvivor/beasts/collectibles) - Rarity, grades, rankings and contracts
+- [Beast Collectibles](/lootsurvivor/beasts/collectibles) - Every species, rarity, grades, rankings and contracts
 - [Beast Music](/lootsurvivor/beasts/music) - Onchain tracks, with a player
 - [Wanted Beasts](/lootsurvivor/beasts/wanted-beasts) - Special bounties with STRK rewards
