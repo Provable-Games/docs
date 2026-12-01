@@ -6,7 +6,7 @@ Greed Run is the Loot Survivor dungeon where you choose your own stake. You ente
 
 | | |
 | --- | --- |
-| **Entry** | Your wager: at least 10 STRK, at most 1/1000 of the house's liquidity |
+| **Entry** | Your wager: at least 10 STRK, at most 1/1000 of the liquidity the house has put in |
 | **Fee** | 5% of each wager goes to the Survivor DAO treasury |
 | **Payout** | Wager after fee × level multiplier × pool ratio |
 | **Top multiplier** | 250x at level 40 (before the pool ratio) |
@@ -17,7 +17,7 @@ Greed Run is the Loot Survivor dungeon where you choose your own stake. You ente
 ## How to Enter
 
 1. Open Greed Run and press **Enter Dungeon**.
-2. Choose your wager. The minimum is 10 STRK. The maximum is 1/1000 of the house's liquidity, which was about 88 STRK on 30 November 2026. The page shows the current range in dollars.
+2. Choose your wager. The minimum is 10 STRK. The maximum is 1/1000 of the liquidity the house has put in, which was about 88 STRK on 1 December 2026. The page shows the current range in dollars.
 3. Pay with any token. The client swaps it to STRK on the way in. If you hold Hyper xSTRK from an earlier win, you can choose **Pay with Balance** and wager it directly.
 
 When you enter, 5% of the wager goes to the Survivor DAO treasury. The other 95% is the wager your payout is based on, and it goes into the prize pool.
@@ -61,7 +61,7 @@ The multiplier grows by 1.2x per level:
 | 35 | 100.47x |
 | 40 and above | 250x |
 
-The **pool ratio** is the prize pool's value divided by the liquidity the house put in. When players have been winning and the pool is below that baseline, every payout shrinks. When the pool is above it, every payout grows. On 30 November 2026 the ratio was about 0.81, so the top payout was about 202x and the **break-even level** was 11. Break-even is the first level where the payout is at least your wager after fee. The Greed Run page always shows the current break-even level and the live top multiplier.
+The **pool ratio** is the prize pool's value divided by the liquidity the house put in. When players have been winning and the pool is below that baseline, every payout shrinks. When the pool is above it, every payout grows. On 1 December 2026 the ratio was about 0.81, so the top payout was about 202x and the **break-even level** was 11. These figures were read from the Greed Run contract (`0x012ac35cf5112dd1bacd2f1e7342eb5951566262ab52c3c7dddd2b9a77840741`): `cost_to_play`, `max_wager`, `fee_bps`, `peg` and `break_even_level`. Break-even is the first level where the payout is at least your wager after fee. The Greed Run page always shows the current break-even level and the live top multiplier.
 
 Both values come from the pool at the moment you claim. The payout you see while playing is a live estimate.
 
@@ -101,7 +101,7 @@ Only within 24 hours of entering the run. After that, the claim is refused.
 
 ### What's the most I can wager?
 
-1/1000 of the house's liquidity, about 88 STRK on 30 November 2026. The minimum is 10 STRK. The entry window always shows the current range.
+1/1000 of the liquidity the house has put in, about 88 STRK on 1 December 2026. The minimum is 10 STRK. The entry window always shows the current range.
 
 ### How do I turn Hyper xSTRK into USDC?
 
