@@ -203,8 +203,21 @@ export default defineConfig({
         ],
       },
       {
+        text: "Dungeons",
+        items: [
+          { text: "Game Modes", link: "/lootsurvivor/game-modes" },
+          { text: "Beast Mode", link: "/lootsurvivor/dungeons/beast-mode" },
+          { text: "Greed Run", link: "/lootsurvivor/dungeons/greed-run" },
+          { text: "Loot Bag", link: "/lootsurvivor/dungeons/loot-bag" },
+          { text: "PvP Dungeons", link: "/lootsurvivor/dungeons/pvp" },
+          { text: "Tournaments", link: "/lootsurvivor/dungeons/tournaments" },
+          { text: "Free & Community", link: "/lootsurvivor/dungeons/free-and-community" },
+        ],
+      },
+      {
         text: "Game Mechanics",
         items: [
+          { text: "Settings", link: "/lootsurvivor/settings" },
           { text: "Dungeon Tickets", link: "/lootsurvivor/dungeon-tickets" },
           { text: "Stats", link: "/lootsurvivor/stats" },
           { text: "Combat", link: "/lootsurvivor/combat" },
@@ -243,6 +256,7 @@ export default defineConfig({
         text: "Reference",
         items: [
           { text: "Contracts", link: "/lootsurvivor/contracts" },
+          { text: "Community & Discord", link: "/lootsurvivor/community" },
           { text: "FAQ", link: "/lootsurvivor/faq" },
         ],
       },

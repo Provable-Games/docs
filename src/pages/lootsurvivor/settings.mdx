@@ -1,0 +1,85 @@
+# Game Settings
+
+Every Loot Survivor run is played on a **settings entry**: a public, on-chain profile that fixes how the adventurer starts (health, gold, stats, gear), how the market behaves and where the game's randomness comes from. Each dungeon picks its own entry, which is why a Beast Mode run, a Loot Bag run and a tournament game can start differently while playing by the same combat rules. This page explains what a settings entry contains, how randomness works, and the settings you can change in the app.
+
+*As of 30 November 2026.*
+
+## Viewing a dungeon's settings
+
+Open a dungeon and choose **View Settings** to see the entry its games use. The panel shows:
+
+| Section | What it tells you |
+| --- | --- |
+| **Adventurer** | Starting health, XP, gold and how many stat points you can spend straight away |
+| **Stats** | Starting Strength, Dexterity, Vitality, Intelligence, Wisdom, Charisma and Luck |
+| **Equipment** | Gear in each slot (Weapon, Chest, Head, Waist, Foot, Hand, Neck, Ring), or "Each run starts with its own gear" when the gear comes from somewhere else, such as your Loot bag |
+| **Bag** | Items already in your bag at the start |
+| **Game** | Whether the run starts in battle, the game seed (or "Random"), the damage reduction while exploring, and the market size |
+
+Some dungeons use more than one entry. The Abstract Dungeon has one per tier, and community dungeons can give different groups different starting kits. In that case the panel lets you switch between them.
+
+A settings entry **cannot be changed once it is written**, and every entry is public. A dungeon can't quietly change the rules of a game you have already started.
+
+## What a settings entry can set
+
+| Setting | Range |
+| --- | --- |
+| Starting health | 1 – 1,023 |
+| Starting XP | up to 30,000 |
+| Starting gold | up to 511 |
+| Stat points available at the start | up to 15 |
+| Each starting stat | up to 31 |
+| Random starting stats | up to 24 points spread at random across your stats |
+| Bag | up to 15 items |
+| Damage reduction while exploring | 0 – 100% |
+| Start in battle | yes / no |
+| Randomness mode | see below |
+| Collectables | whether beasts you defeat count towards collectables |
+
+Random starting stats mean two adventurers on the same dungeon can start differently. Beast Mode uses them, so check your stats before your first move.
+
+## Randomness
+
+Most current dungeons (Beast Mode, Greed Run, Loot Bag, Karats, the Abstract Dungeon, PvP Dungeons and Tournaments) run on Loot Survivor's **commit-reveal** system:
+
+1. You choose an action and **commit** to it on-chain.
+2. The action's randomness comes from the hash of a Starknet block that **did not exist yet** when you committed. Nobody, including you, us or a sequencer, can know the outcome when the choice is made.
+3. When the run ends it is **verified**: the full list of actions is replayed through the same rules and checked against what you committed. Rewards that depend on how you played, such as claiming beasts, are only paid after verification.
+
+This replaced the older live-VRF system. There is no separate VRF option to choose. Randomness is part of the settings entry:
+
+| Mode | How it behaves |
+| --- | --- |
+| **Full** | Every action rolls fresh randomness from a future block. The standard mode. |
+| **Seeded** | Outcomes follow from the entry's fixed game seed and your progress, so every player on that entry faces the same sequence. Useful for fair head-to-head competition. |
+| **Per level** | What you meet on each level is fixed by the seed, while combat and other rolls stay live. |
+
+## App settings
+
+Open **Settings** in the game to change how the client behaves on your device. These don't affect the rules of any run.
+
+- **Game:** skip the combat delay, skip the first battle, always use the mobile layout.
+- **Animations, Music and Sound:** turn them on or off.
+- **Tutorial:** replay the walkthrough.
+- **Verification:** "Check every action against the chain" makes the client confirm each result against Starknet as you play. It's slower but stricter.
+- **RPC Nodes:** use your own Starknet RPC (primary and backup, HTTP and WebSocket) if the default is slow where you are. Saving reloads the game. Your wallet keeps its own connection.
+- **Account:** wallet and account options.
+
+## FAQ
+
+**Why did my adventurer start with different stats from my friend's?**
+The dungeon's settings entry gives out random starting stats. Open View Settings on the dungeon to see how many.
+
+**Can a dungeon change its rules mid-event?**
+Not for games already minted. Every game is tied to a settings entry, and entries can't be edited. A dungeon can switch new games to a different entry.
+
+**Can anyone predict my next roll?**
+No. A committed action's randomness comes from a block that's produced after you commit.
+
+**What does "Seeded" mean on a tournament?**
+Everyone on that entry faces the same sequence, so the best play wins rather than the luckiest roll.
+
+**The game feels slow or won't load, what can I do?**
+Try a different RPC under Settings → RPC Nodes, and turn off "Check every action against the chain" if you have it on.
+
+See also [Game Modes](/lootsurvivor/game-modes), [Stats](/lootsurvivor/stats) and [Market](/lootsurvivor/market).

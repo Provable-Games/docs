@@ -1,0 +1,80 @@
+# Community and Discord
+
+The Loot Survivor Discord is where events are announced, players get help, and some roles unlock special events such as Super Survivor PvP series and role-gated tournaments. Roles that depend on your play are given automatically once you link the wallet you play with to your Discord account. This page explains the Super Survivor role, how to link a wallet, and what to do when a role doesn't show up.
+
+*As of 30 November 2026.*
+
+Join the Discord: [discord.gg/DQa4z9jXnY](https://discord.gg/DQa4z9jXnY). News also goes out on [@LootSurvivor](https://x.com/LootSurvivor).
+
+## The Super Survivor role
+
+**How to get it:** score at least **1,000 XP in a Beast Mode run**, then link the wallet that holds that game to your Discord account.
+
+- The run counts from its on-chain record. You don't have to settle (verify) it first.
+- The check looks at the wallet that **currently owns** the game.
+- Once you have the role, you keep it. It stays even if you later disconnect, and it isn't taken away when the rules change for new players.
+- Roles earned under earlier versions of the rule (the Proving Grounds dungeon and older gates) are kept too.
+
+**What it unlocks:** role-only events, such as the [Super Survivor PvP series](/lootsurvivor/dungeons/pvp) and [tournaments](/lootsurvivor/dungeons/tournaments) that require the role. Each event says on its page whether it needs a role.
+
+New to Beast Mode? See [Beast Mode](/lootsurvivor/dungeons/beast-mode).
+
+## Linking your wallet
+
+The bot that gives roles is called **Warden**. It needs proof that a wallet is yours: connecting Discord alone isn't enough, you also sign once with the wallet. There are two ways to link.
+
+### On lootsurvivor.io (recommended)
+
+1. Go to [lootsurvivor.io/connect](https://lootsurvivor.io/connect).
+2. **Log in with the wallet you play with.** If you have more than one account, use the one that holds your games.
+3. **Connect Discord** and approve the Discord sign-in.
+4. **Sign once** (**Link wallet**) so the bot knows this wallet is yours.
+
+When it says **Discord linked**, roles update within a few minutes.
+
+### With the Discord bot
+
+1. In the Loot Survivor Discord, type `/connect`.
+2. Choose the network (Starknet mainnet for Loot Survivor).
+3. Open the link the bot sends you. It's unique to you, so don't share it.
+4. Sign the message with your wallet.
+
+### Other bot commands
+
+| Command | What it does |
+| --- | --- |
+| `/refresh` | Re-checks your wallet and updates your roles. A role you keep permanently shows as **Retained (permanent award)**. |
+| `/profile` | Shows your linked wallets and roles. |
+| `/help` | Lists the commands. |
+
+### Rules to know
+
+- **One wallet per network for each Discord account,** and each wallet can be linked to only one Discord account.
+- **Links are permanent.** The bot won't move your Discord to a different wallet. If you need to change it, ask an admin in Discord.
+- **Link the wallet you actually play with.** A role check only sees games owned by the linked wallet.
+
+## Troubleshooting
+
+**I linked my wallet but didn't get the role.**
+
+Give it a few minutes, then run `/refresh`. If you still don't have it, check that the linked wallet is the one that owns your 1,000 XP Beast Mode game (`/profile` shows it), and that the run reached 1,000 XP.
+
+**I only connected Discord, I didn't sign anything.**
+
+Then the wallet isn't linked yet. Go back to [lootsurvivor.io/connect](https://lootsurvivor.io/connect) and press **Link wallet** to sign.
+
+**"Authentication failed... try connecting again"**
+
+That message comes from your wallet's sign-in screen, not from the role check. Try the sign-in again.
+
+**I linked the wrong wallet.**
+
+The bot won't change an existing link itself. Ask an admin in the Discord.
+
+**Does the role ever expire?**
+
+No. The Super Survivor role is permanent once given.
+
+**Which events need a role?**
+
+The event's page tells you. Super Survivor PvP series and some tournaments require the Super Survivor role.

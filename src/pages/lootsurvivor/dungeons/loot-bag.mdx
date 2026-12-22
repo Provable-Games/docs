@@ -1,0 +1,126 @@
+# Loot Bag
+
+The Loot Bag dungeon is for holders of the original Ethereum Loot bags. You enter by proving you own a bag, and that bag becomes your adventurer's starting gear. Each bag gets one free run a day. The dungeon has its own 30-Beast collection: kill a named Beast first, claim it when the run ends, then keep it or sell it to a buyback pool for ETH. If you don't own a bag, you can buy an unplayed adventurer on the dungeon's Market. Everything on this page is as of 30 November 2026.
+
+## At a Glance
+
+| | |
+| --- | --- |
+| **Entry** | A Loot bag in an Ethereum wallet: free, one run per bag every 23 hours |
+| **No bag?** | Buy an unplayed adventurer on the Market tab |
+| **Starting gear** | The items in your bag |
+| **Run length** | Endless. Runs never expire |
+| **Rewards** | Beasts from a 30-Beast collection, which you can sell for ETH or stake to go Mega |
+| **Claiming** | On the death screen, after you verify the run |
+
+## How to Enter with a Bag
+
+1. Open the Loot Bag dungeon and press **Enter Dungeon**, then choose to enter with a Loot bag.
+2. Connect the Ethereum wallet that holds your bags. If you signed in to the game with that Ethereum wallet, your bags show up straight away.
+3. Pick a bag. Each bag shows its items, and bags on cooldown are marked **On cooldown**.
+4. Sign one message in your Ethereum wallet. It names the dungeon, the bag, the account that receives the run, the network and the time. Signing costs nothing.
+
+Behind the scenes, the entry carries two things:
+
+- **Proof of ownership.** The dungeon checks your bag against a snapshot of Ethereum Loot owners that is rebuilt continuously. The client fetches the proof for you.
+- **Your signature.** It shows the bag's owner approved this entry for this account. A signature is valid for 5 minutes and can only be used once.
+
+Each bag can enter once every 23 hours. The cooldown follows the bag, not the wallet, so passing a bag to another wallet doesn't reset it.
+
+### What can't enter
+
+- **Bags held by a contract.** A bag in a smart-contract wallet, vault or escrow is in the snapshot, but nothing can sign for it. Move it to a regular Ethereum wallet first.
+- **A bag you just bought.** The snapshot has to catch up with the transfer before the bag counts as yours.
+
+## The Market
+
+The **Market** tab holds a pool of unplayed Loot Bag adventurers.
+
+- **Buy:** pick an adventurer and see its items and starting stats before you buy. Prices are in SURVIVOR, and you can pay with any token, which is swapped to SURVIVOR. Each purchase raises the price a little and each sale lowers it.
+- **Sell:** sell any of your unplayed Loot Bag runs back to the pool. A bag still in your Ethereum wallet can be entered and sold in one go, as long as it isn't on cooldown.
+
+## How a Run Works
+
+### Your bag is your gear
+
+Every Loot bag holds eight items. Your run starts with that bag's items as your gear. Each run also starts with:
+
+- 100 health
+- 10 gold
+- no bonus stat points, because the bag already carries the run's power
+
+Which bag you pick matters: the bag picker shows each bag's items before you enter.
+
+### Commit-reveal
+
+Like the other current dungeons, Loot Bag uses commit-reveal. Each move is committed onchain and resolved by a later block hash, so nobody can know a move's result before it's locked in. Moves are Starknet transactions and need a little STRK for gas. If your account runs low, the game offers to top it up.
+
+Runs have no time limit. There's no Exit Dungeon button: the run ends when your adventurer dies.
+
+## Collecting Beasts
+
+The Loot Bag dungeon has its own collection of **30 Beasts**, drawn in the dungeon's own art. Only named Beasts (level 19 and up, with a prefix and a suffix) can be collected, and each named Beast exists once. Slay it first and claim it first, and it's yours.
+
+When the run ends:
+
+1. Wait out the short countdown on the death screen. The run can't be verified until the block hash behind your last move exists.
+2. Verify the run and claim your Beasts. The death screen's button goes from **Verify Game** to **Claim Beasts**.
+
+Some things to know:
+
+- **First claim wins.** If someone else claims the same named Beast before you, yours can't be minted. The game warns you before you leave with Beasts unclaimed.
+- **Card grade and background are revealed when the run ends,** not when you make the kill. The card grade is 10 (10%), 9 (15%), 8 (25%), 7 (25%), 6 (20%) or 5 (5%). 5% of Beasts have the MIDI background.
+- **Beasts go to the run's owner.** They're minted as [Beast collectibles](/lootsurvivor/beasts/collectibles) (Beasts V3) to the account that owns the adventurer.
+
+## Going Mega
+
+Every Loot beast has a **Mega** form with its own art. To get one, **stake** a beast you own from the dungeon's **Mega** tab and wait for it to transform.
+
+- **207 Mega places per beast.** Each of the 30 beasts can become Mega at most 207 times. Staking takes one place, which guarantees your transformation unless your beast is taken first (see below).
+- **The wait grows as places fill.** The first stake of a beast waits 3 days. Each place taken adds to the wait, up to 90 days for the last places. The Mega tab shows the current wait for every beast.
+- **Transform when it's ready.** Once the wait is over, the beast transforms into its Mega form with the same level and health. Anyone can trigger this, and the Mega always goes to you.
+- **A staked beast can be taken.** While your beast is staked, another player who kills that same named beast in a later run can claim it. Your staked beast is burned and they get a fresh one. You'll see a "staked beast was taken" alert if this happens.
+- **There's no unstaking.** A staked beast either transforms or, once every Mega place for that beast is filled, can be taken back.
+- **When every place is held,** you can still join a queue. A queued stake always waits 90 days and only transforms if a place comes free, which happens when a guaranteed stake is taken by a kill.
+
+Mega beasts have their own buyback pools, shown alongside the regular ones.
+
+## Selling Beasts for ETH
+
+Each Beast tier has a **buyback pool** funded by the Loot DAO, which buys that tier's Beasts for ETH. A pool's price rises for as long as nobody sells to it and drops with each sale. Each regular tier pool has a budget of 2 ETH. The dungeon's overview shows every pool's current price, how much of its budget has been paid out and how many Beasts it has bought.
+
+To sell, open the Beast from your collection page, or from the popup after you claim it, and sell it there.
+
+## FAQ
+
+### Do I need ETH or to pay to enter?
+
+No. Entering with your own bag is free, and the signature is free. You only need a little STRK on Starknet for the moves.
+
+### My bag is on cooldown. When can I play it again?
+
+23 hours after its last entry. The bag picker shows a countdown.
+
+### I own a bag but the game says "No Loot bags found".
+
+Check that you connected the Ethereum wallet that actually holds the bag. Bags in a contract wallet or vault can't sign, and a bag you just received has to wait for the snapshot to update.
+
+### I don't own a Loot bag. Can I still play?
+
+Yes. Buy an unplayed adventurer on the Market tab with SURVIVOR or any other token.
+
+### Do my run's Beasts get minted automatically?
+
+No. Claim them on the death screen after you verify the run. Until you claim, anyone who killed the same Beast can claim it first.
+
+### Where does the ETH for selling Beasts come from?
+
+From the Loot DAO's buyback pools. Each tier's pool buys only that tier's Beasts, up to its budget.
+
+## Related
+
+- [Loot](/lootsurvivor/loot)
+- [Beast Collectibles](/lootsurvivor/beasts/collectibles)
+- [Beast Mode](/lootsurvivor/dungeons/beast-mode)
+- [Greed Run](/lootsurvivor/dungeons/greed-run)
+- [Game Modes](/lootsurvivor/game-modes)

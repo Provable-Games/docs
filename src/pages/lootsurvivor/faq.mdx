@@ -12,7 +12,7 @@ Loot Survivor is a fully onchain dungeon crawler RPG built on Starknet. Every ac
 
 **Is Loot Survivor free to play?**
 
-There are separate free testnet games for practice. Mainnet dungeons may require an entry fee or ticket, and mainnet transactions incur gas fees unless sponsorship is available. Free or sponsored mainnet entry still uses real contracts and is covered by the mainnet platform terms.
+[Trials](/lootsurvivor/dungeons/free-and-community#trials) is free practice inside the game, and some dungeons give eligible players free games (see [Game Modes](/lootsurvivor/game-modes)). Other mainnet dungeons need a ticket, wager or other entry, and mainnet transactions incur gas fees unless sponsorship is available. Free or sponsored mainnet entry still uses real contracts and is covered by the mainnet platform terms.
 
 **What do I need to play?**
 
@@ -61,7 +61,7 @@ Loot Survivor runs on Starknet, a Layer 2 network for Ethereum. Fees and confirm
 
 **Are the game outcomes truly random?**
 
-The randomness mechanism depends on the dungeon. Some use a VRF (Verifiable Random Function); others use a commit-reveal system based on future block hashes. Review the rules and deployed contracts for the dungeon you choose.
+Current dungeons use commit-reveal: you commit each action, and its randomness comes from the hash of a Starknet block produced after you committed, so nobody can know the outcome when the choice is made. Older dungeons used a VRF (Verifiable Random Function). Each dungeon's settings entry also sets a randomness mode; see [Game Settings](/lootsurvivor/settings#randomness).
 
 **Can I verify the game logic?**
 
@@ -75,7 +75,7 @@ Optimizations include packed storage, batch operations, and efficient algorithms
 
 **How does the market work?**
 
-The in-game market refreshes when you level up, uses VRF seeds for item generation, and prices decrease with Charisma. No real money transactions between players.
+The in-game market refreshes when you level up, draws its items from the game's randomness, and prices decrease with Charisma. No real money transactions between players.
 
 **Can I trade items with other players?**
 
@@ -83,7 +83,7 @@ Currently, direct player-to-player trading is not implemented. All trading happe
 
 **Are there rewards for playing?**
 
-Yes. When you kill beasts during gameplay, you collect them and earn $SURVIVOR tokens on collection. [Budokan](/budokan) tournaments with prize pools are another way to earn rewards. Check [Discord](https://discord.gg/Q36rUxS66c) for current tournament info and schedules.
+It depends on the dungeon. In [Beast Mode](/lootsurvivor/dungeons/beast-mode), the first collection of each named beast species pays SURVIVOR, after you verify the run and claim. [Greed Run](/lootsurvivor/dungeons/greed-run) pays out on your wager when you exit alive, and [Tournaments](/lootsurvivor/dungeons/tournaments) and [PvP Dungeons](/lootsurvivor/dungeons/pvp) have their own prizes. [Game Modes](/lootsurvivor/game-modes) lists them all. Check [Discord](https://discord.gg/Q36rUxS66c) for current tournament info and schedules.
 
 ## Wallet & Account
 
@@ -119,11 +119,11 @@ There is no hard level cap. The theoretical maximum depends on your ability to s
 
 **How are beasts generated?**
 
-Beasts are generated from VRF seeds based on your adventurer's level, a random seed value, and tier distribution tables. See: [Combat Mechanics](/lootsurvivor/combat).
+Beasts are generated from your adventurer's level, the action's randomness (the hash of a Starknet block produced after you committed) and tier distribution tables. See: [Combat Mechanics](/lootsurvivor/combat).
 
 **Can I predict market items?**
 
-No. Market items use VRF seeds for true randomness (unless configured otherwise in settings).
+No. Market items come from the same commit-reveal randomness, unless the dungeon's [settings entry](/lootsurvivor/settings#randomness) uses a seeded mode.
 
 ## Troubleshooting
 
@@ -157,7 +157,7 @@ Report bugs on [GitHub](https://github.com/Provable-Games/death-mountain/issues)
 
 **Are there tournaments?**
 
-Yes. Regular tournaments with prize pools are held on [Budokan](/budokan), the permissionless tournament platform. Check Discord for announcements and schedules.
+Yes. Open the [Tournaments](/lootsurvivor/dungeons/tournaments) dungeon in the game to browse and enter them. They run on [Budokan](/budokan), the permissionless tournament platform. [PvP Dungeons](/lootsurvivor/dungeons/pvp) series run free daily 3-player tables. Check Discord for announcements and schedules.
 
 ## Legal & Safety
 
